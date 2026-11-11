@@ -1,0 +1,92 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+
+# ==========================
+# Environnements virtuels
+# ==========================
+venv/
+.venv/
+env/
+
+# ==========================
+# Configuration sensible
+# ==========================
+.env
+.env.*
+!.env.example
+
+# ==========================
+# Machine Learning
+# ==========================
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.onnx
+*.h5
+*.keras
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Weights & Biases
+wandb/
+
+# ==========================
+# Datasets
+# ==========================
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/*.dvc
+
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/*.dvc
+
+# DVC
+.dvc/cache/
+
+# ==========================
+# Notebooks
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# Tests et qualité
+# ==========================
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# ==========================
+# RAG / Vector Database
+# ==========================
+chroma_db/
+qdrant_storage/
+
+# ==========================
+# Logs
+# ==========================
+*.log
+logs/
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# Système
+# ==========================
+.DS_Store
+Thumbs.db
