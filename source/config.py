@@ -1,1 +1,1 @@
-PROJECT_NAME = "support-client-intelligent"
+PROJECT_NAME = "Support-Client-Intelligent-B"
