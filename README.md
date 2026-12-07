@@ -145,3 +145,7 @@ docker compose up --build
 🚧 Projet en cours de développement.
 
 Les fonctionnalités seront développées progressivement selon les différentes phases du cahier des charges.
+## Integration continue
+
+Le projet utilise Jenkins pour automatiser
+la verification du code et l'execution des tests.
