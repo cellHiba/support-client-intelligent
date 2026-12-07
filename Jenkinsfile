@@ -17,11 +17,8 @@ pipeline {
 
                 sh '''
                     python3 --version
-
                     python3 -m venv venv
-
                     venv/bin/pip install --upgrade pip
-
                     venv/bin/pip install -r requirements.txt
                 '''
             }
@@ -32,9 +29,19 @@ pipeline {
                 echo 'Execution des tests Python'
 
                 sh '''
-                    venv/bin/pytest tests/ -v
+                    mkdir -p reports
+
+                    venv/bin/pytest tests/ -v \
+                        --junitxml=reports/junit.xml
                 '''
             }
+        }
+    }
+
+    post {
+        success {
+            archiveArtifacts artifacts: 'reports/*.xml',
+                             fingerprint: true
         }
     }
 }
